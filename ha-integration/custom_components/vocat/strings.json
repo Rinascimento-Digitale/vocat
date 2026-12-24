@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Limen Vocat",
+        "data": {
+          "host": "Host / IP address",
+          "port": "Port"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Discovered Limen Vocat",
+        "description": "Add {name} to Home Assistant?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach Vocat at the specified address."
+    },
+    "abort": {
+      "already_configured": "This Vocat device is already configured."
+    }
+  }
+}
